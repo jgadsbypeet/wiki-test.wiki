@@ -24,15 +24,3 @@ Empathetic-design: we help you deliver customer-centric, immersive experiences, 
 Organic growth: expanding your website capacity and functions as you grow 
 
 Sustainable evolution and agility: adapting to the evolving needs and demands of your industry and customers to give your business that energy boost when it needs it and keep it agile and healthy in the long run
-
-So go ahead! Go bananas for (Re)monkeys and give your business the ability to be agile, (re)generate, grow and evolve right from the start.
- (R)emonkeys...because we're human too. 
-Psst! What is the cheekiest thing you have ever done to help grow your business?
-
-                                                
-
-
-
-
-
-All rights reserved © Remonkeys 2016
